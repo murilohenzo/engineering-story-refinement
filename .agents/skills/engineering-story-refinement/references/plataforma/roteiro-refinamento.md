@@ -1,4 +1,4 @@
-# Steps de refinamento — roteiro preenchível
+# Roteiro de refinamento de plataforma — preenchível
 
 Para cada etapa, registre resposta, estado (confirmado/hipótese/proposta/a definir/N/A justificado), fonte e pendência. Use as perguntas relevantes, não um interrogatório. Se houver lacuna que impede início, mantenha o card em rascunho/refinamento ou bloqueado e indique o próximo passo.
 

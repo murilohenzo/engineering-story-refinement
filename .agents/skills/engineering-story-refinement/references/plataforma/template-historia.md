@@ -1,4 +1,4 @@
-# Template de história — copiar para o quadro
+# Template de história de plataforma — copiar para o quadro
 
 Preencha com fatos confirmados; use `[A definir: ...]`, `[Hipótese: ...]`, `[Proposta: ...]` ou `[N/A: justificativa]`. Campos condicionais não exigem texto artificial. Use IDs e links apenas se conhecidos. Remova instruções auxiliares ao publicar, preserve pendências.
 

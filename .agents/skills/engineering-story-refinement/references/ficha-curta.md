@@ -10,4 +10,6 @@
 
 **Pendência e próximo passo** — Decisão ou dependência que afeta a entrega, responsável e prazo quando conhecidos.
 
+**Prontidão e conclusão** *(quando o time avaliar início ou conclusão)* — Para o DoR, o estado de cada condição de início e o fato que o sustenta, seguido do parecer. Para o DoD, a evidência planejada por CA e quem vai validá-la. Mantenha a execução e o aceite pendentes até serem registrados.
+
 Em uma revisão, acrescente o que mudou em relação ao card recebido e sinalize propostas que ampliam o compromisso original. Na conclusão, registre a evidência e o aceite de quem validou.

@@ -1,4 +1,4 @@
-# DoR e DoD — gates do guia (p. 3)
+# DoR e DoD da plataforma — gates do guia (p. 3)
 
 Estados por condição: atendido com evidência; não atendido (impedimento confirmado); a confirmar (informação insuficiente); N/A justificado quando condicional. Não confundir ausência de evidência com evidência de ausência. Um subitem crítico pendente impede considerar a condição atendida.
 

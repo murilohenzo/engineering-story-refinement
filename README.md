@@ -12,15 +12,37 @@ A skill usa a ficha curta para pedidos e revisões. Se houver dúvida sobre a jo
 
 A história refinada pode ser entregue ao SDD do time. A própria ficha explica o problema observado, como a solução proposta o resolve e qual ganho se espera para quem vai usá-la. Os critérios de aceite descrevem como verificar o comportamento da entrega.
 
-Quando um acordo entre áreas ou uma exceção importante pode ter ficado só na conversa, a skill prevê uma rodada de [leitura independente antes do SDD](.agents/skills/engineering-story-refinement/references/08-leitura-independente.md). O revisor recebe apenas a ficha. Quem conduziu a entrevista compara as dúvidas com os acordos do time e corrige omissões ou registra a decisão em aberto. Para experimentar, peça “Leia a história de estoque como alguém que vai recebê-la no SDD e indique se duas interpretações mudariam um teste”.
+Quando um acordo entre áreas ou uma exceção importante pode ter ficado só na conversa, a skill prevê uma rodada de [leitura independente antes do SDD](.agents/skills/engineering-story-refinement/references/leitura-independente.md). O revisor recebe apenas a ficha. Quem conduziu a entrevista compara as dúvidas com os acordos do time e corrige omissões ou registra a decisão em aberto. Para experimentar, peça “Leia a história de estoque como alguém que vai recebê-la no SDD e indique se duas interpretações mudariam um teste”.
 
 Para avaliar o custo dessa rodada no piloto, compare histórias de complexidade semelhante com e sem leitura independente. Observe tempo e tokens do refinamento até a primeira especificação utilizável, quantos achados mudaram o card e quantas dúvidas o SDD precisou devolver ao engenheiro.
 
 No [ensaio de rastreamento para Atendimento](example/03-rastreamento-para-atendimento.md), a leitura independente revelou duas decisões que mudaram o aceite: quando exibir o rastreio e como agir se o link estiver associado a outra caixa.
 
+O [teste da versão 2.3.0 com renovação de certificados](example/04-teste-da-skill-certificados.md) registra uma execução completa: triagem de plataforma, entrevista, leitura independente por um revisor isolado e conferência dos cenários de validação.
+
 ### Usar no Codex
 
 Abra este repositório e peça, por exemplo, “Use $engineering-story-refinement para revisar este card com base no relato do cliente. Preserve as decisões confirmadas e destaque o que mudou”. Para usar em outro projeto, copie a [pasta da skill](.agents/skills/engineering-story-refinement/) inteira para a pasta .agents/skills desse projeto.
+
+### Estrutura da skill
+
+```text
+.agents/skills/engineering-story-refinement/
+├── SKILL.md                        fluxo comum: triagem, ficha, conversa, revisão e entrega
+└── references/
+    ├── ficha-curta.md              entrada e entregável de todas as engenharias
+    ├── mapear-e-dividir-historias.md
+    ├── leitura-independente.md
+    ├── matriz-qualidade.md         heurística proposta, não acordo do time
+    ├── cenarios-validacao.md       testes manuais CV-01 a CV-20
+    └── plataforma/                 acordos e apoio exclusivos do time de plataforma
+        ├── diretrizes.md
+        ├── dor-dod.md
+        ├── template-historia.md
+        └── roteiro-refinamento.md
+```
+
+O SKILL.md indica em uma tabela qual referência carregar em cada situação. Regras de outra engenharia entram numa pasta própria em `references/`, ao lado de `plataforma/`, e são citadas na triagem do SKILL.md.
 
 ## Experimentar o fluxo
 
@@ -52,4 +74,4 @@ Ao final, o card reúne a ficha curta, o parecer de prontidão e o plano de comp
 - Card existente — “O card prevê exportar em CSV. O cliente informa que os filtros somem na exportação. Revise o aceite.”
 - Plataforma — “A renovação do certificado já tem procedimento e janela aprovados. Qual o encaminhamento?”
 
-Confira as decisões esperadas nos [cenários](.agents/skills/engineering-story-refinement/references/06-exemplos-validacao.md). O pacote contém instruções e referências em Markdown. Uma implantação no Vertex AI requer uma aplicação que carregue esses arquivos e gerencie o estado da conversa.
+Confira as decisões esperadas nos [cenários](.agents/skills/engineering-story-refinement/references/cenarios-validacao.md). O pacote contém instruções e referências em Markdown. Uma implantação no Vertex AI requer uma aplicação que carregue esses arquivos e gerencie o estado da conversa.

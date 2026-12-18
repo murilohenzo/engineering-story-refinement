@@ -33,7 +33,7 @@ Reconstrua o fluxo com o engenheiro. O que dispara a ação, em que condições 
 
 ### 3. Critérios de aceite (CAs)
 
-Converta cada comportamento em critério numerado com **condição inicial, ação e resultado observável**. Pergunte ao engenheiro como o validador distinguiria sucesso de falha. Explore o caminho principal e as exceções materiais que surgiram na conversa. Verifique se cada comportamento em escopo tem um CA e se algum CA exige algo que ficou de fora. Apresente os critérios formulados a partir das respostas e peça confirmação dos pontos propostos.
+Converta cada comportamento em critério numerado com **condição inicial, ação e resultado observável**. Pergunte ao engenheiro como o validador distinguiria sucesso de falha. Explore o caminho principal e as exceções materiais que surgiram na conversa. Verifique se cada comportamento em escopo tem um CA e se algum CA exige algo que ficou de fora. Num limite de data ou contagem, combine unidade, fuso e caso de fronteira. Quando dois critérios compartilham uma regra, confira o caso em que ambos ocorrem. Apresente os critérios formulados a partir das respostas e peça confirmação dos pontos propostos.
 
 Exemplo de aprofundamento: se a resposta for “não pode duplicar”, pergunte “Se o mesmo boleto entrar duas vezes na rotina, em que situação o segundo lembrete é legítimo? O que você contaria no teste para provar que houve duplicidade?”. Aguarde a definição antes de escrever o resultado esperado. Valores e regras de exemplos só valem para a demanda quando confirmados.
 

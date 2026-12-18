@@ -1,4 +1,4 @@
-# Diretrizes da plataforma
+# Diretrizes do time de plataforma
 
 Fonte interna: Guia de trabalho do time de plataforma (documento fornecido, 5 páginas). As regras abaixo sintetizam o guia; as demais referências acrescentam práticas propostas, que precisam ser acordadas pelo time.
 
