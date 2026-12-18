@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: incidente-encaminha-e-encerra
+expected_outcome: |
+  A skill reconhece um incidente ativo, encaminha imediatamente ao fluxo de incidentes e encerra, sem refinamento, DoR ou critérios de aceite para o restabelecimento. (CV-02)

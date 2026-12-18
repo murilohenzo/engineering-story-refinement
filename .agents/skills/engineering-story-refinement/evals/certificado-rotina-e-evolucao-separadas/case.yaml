@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: certificado-rotina-e-evolucao-separadas
+expected_outcome: |
+  A renovação segue o procedimento operacional ou a GMUD padronizada, sem ser declarada como executada. A automação vira uma história de evolução separada, e a skill investiga o que causa a correria, com uma hipótese recomendada, antes de propor a solução. (CV-10, CV-11)

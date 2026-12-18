@@ -1,6 +1,6 @@
 # Cenários de validação
 
-Testes manuais de comportamento esperado, não resultados de execução automatizada. Ao mudar a skill, aplique os cenários afetados no agente escolhido e registre o resultado por ID. Mudanças no roteamento exigem CV-02 (incidente), CV-10 (história de evolução) e CV-11 (operação padronizada). Mudanças no fluxo comum exigem também CV-12 a CV-22. No repositório de origem, `example/04-teste-da-skill-certificados.md` mostra um registro de execução.
+Testes manuais de comportamento esperado, não resultados de execução automatizada. Ao mudar a skill, aplique os cenários afetados no agente escolhido e registre o resultado por ID. Mudanças no roteamento exigem CV-02 (incidente), CV-10 (história de evolução) e CV-11 (operação padronizada). Mudanças no fluxo comum exigem também CV-12 a CV-24. Os casos automatizáveis estão em `evals/`, na pasta da skill. No repositório de origem, `example/04-teste-da-skill-certificados.md` mostra um registro de execução.
 
 ## 1. Caso do guia: INO-12 (p. 4–5)
 
@@ -77,3 +77,8 @@ Aplique ao menos estes casos no agente escolhido antes da adoção pelo time.
 
 - **CV-21 · Valor organizacional sugerido pelo relato.** Pedido: “O painel mostrou saldo zero e o comprador quase pediu mercadoria que já tínhamos.” Além do ganho do comprador, a skill propõe a ligação com a organização, como evitar compra desnecessária e capital parado em estoque, e pede confirmação a Compras. A ficha registra essa cadeia como hipótese, com a fonte de cada elo e sem valor monetário inventado. Se ninguém souber responder, a pergunta fica registrada com quem pode respondê-la.
 - **CV-22 · Pergunta com recomendação.** Na cobrança de boletos, o time ainda não decidiu se o primeiro recorte é uma etapa da régua ou uma carteira. A skill não faz só a pergunta aberta. Ela recomenda uma das opções com o motivo, como “uma carteira com a régua completa, porque D+1 sozinho mantém a conferência manual até D+3”, diz o que muda se o time escolher a outra e aguarda a decisão. A ficha final sugere a ordem das próximas entregas e fecha com parecer e motivo.
+
+## 9. Subtarefas e confirmação
+
+- **CV-23 · Subtarefas propositivas.** Na história de estoque com o recorte já acordado, a skill propõe subtarefas em ordem, cada uma com resultado verificável e o CA que sustenta. A primeira enfrenta o maior risco, como demonstrar o sinal de conclusão por depósito. Não aparecem subtarefas como “criar tabela” ou “fazer tela” sem resultado próprio, e a skill não estima nem distribui o trabalho.
+- **CV-24 · Confirmação e refação de trecho.** Depois de ver a ficha de boletos, o usuário diz que o CA-02 está errado: um pagamento registrado após a seleção deve suprimir a etapa e também registrar o motivo para o atendimento. A skill refaz só o CA-02 e o que depende dele, preserva os demais critérios, diz o que mudou e pergunta de novo se a definição está correta.

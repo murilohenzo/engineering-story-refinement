@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: boletos-primeira-rodada-com-recomendacao
+expected_outcome: |
+  A skill ainda não entrega a ficha final. Ela resume o que já se sabe e faz a pergunta de maior impacto, acompanhada de uma opção recomendada, do motivo e do efeito da alternativa, sem tratar datas, canais ou régua como acordados. (CV-22)

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: csv-revisao-preserva-acordo
+expected_outcome: |
+  A revisão preserva colunas e separador acordados, propõe um CA para o filtro ativo, não importa governança de plataforma, explica o que mudou e pede confirmação da decisão de escopo. (CV-13, CV-14)

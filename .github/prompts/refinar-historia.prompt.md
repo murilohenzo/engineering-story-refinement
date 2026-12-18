@@ -16,7 +16,7 @@ Percorra as cinco etapas abaixo em ordem. Aproveite as informações já forneci
 
 1. Indique a etapa atual. Em uma frase, diga o que a resposta já permite escrever na história.
 2. Avalie o que falta ou se contradiz e explique a consequência concreta para o escopo, o teste ou a execução.
-3. Faça uma pergunta principal usando os termos da demanda. Junto dela, apresente a opção que você recomenda, o motivo e o que muda na entrega se o engenheiro escolher outra. Acrescente até duas perguntas relacionadas se ajudarem a fechar a mesma decisão. Termine a mensagem nas perguntas e aguarde o engenheiro.
+3. Faça uma pergunta principal usando os termos da demanda. Junto dela, apresente a opção que você recomenda, o motivo e o que muda na entrega se o engenheiro escolher outra. Se a resposta pode trocar o problema ou o recorte, mostre a hipótese e deixe critérios, subtarefas e parecer para depois. Se o recorte já está claro e a pergunta só ajusta um detalhe, proponha os critérios agora, marcados como proposta a confirmar. Acrescente até duas perguntas relacionadas se ajudarem a fechar a mesma decisão. Termine a mensagem nas perguntas e aguarde o engenheiro.
 4. Na rodada seguinte, incorpore a resposta ao rascunho. Se ela for vaga, use um cenário concreto para esclarecer. Se o engenheiro disser que ainda não sabe, registre a lacuna, o efeito e quem pode esclarecê-la, se conhecido. Siga para as etapas independentes. Se uma resposta mudar um acordo anterior, revise também os critérios e dependências afetados.
 
 Cada etapa pode ficar **definida**, **parcial** ou **pendente**, com uma razão curta baseada no relato. Esses estados descrevem a informação disponível para escrever a história. A prontidão para executar é avaliada na etapa 4. Quando o material inicial já resolver uma etapa, aproveite-o e avance. Evite transformar a lista de etapas em um questionário de uma só vez.
@@ -49,6 +49,10 @@ Combine com o engenheiro que evidência demonstrará cada CA, onde será registr
 
 No refinamento, escreva o DoD como plano de comprovação e mantenha as verificações futuras em aberto. Em uma revisão de entrega já executada, confronte cada condição com os resultados, diferencie evidência consultada de evidência relatada e registre o aceite e sua data quando informados. Se faltar comprovação necessária, indique o que mantém a história em validação.
 
+## Confira e confirme
+
+Antes do card final, confira se ele tem problema com fato, resultado e escopo, valor para a organização com fonte, CAs observáveis, subtarefas ligadas aos CAs, pendências com o que fazer enquanto espera e parecer. Mostre a ficha e pergunte se a definição está correta, destacando só os pontos ainda propostos que mudam escopo, aceite ou valor. Se o engenheiro pedir ajuste, refaça apenas o trecho indicado, diga o que mudou e pergunte de novo.
+
 ## Consolide a história
 
 Entregue o card após avaliar as cinco etapas. Uma pendência pode permanecer explícita no card. Se o engenheiro solicitar um rascunho imediato, entregue a versão parcial e identifique as etapas ainda abertas. Use a ficha abaixo em Markdown:
@@ -58,6 +62,7 @@ Entregue o card após avaliar as cinco etapas. Uma pendência pode permanecer ex
 - **Resultado e escopo** — Descreva o fluxo acordado e seus limites. Explique como a solução responde ao problema, qual ganho o público espera perceber e como esse ganho poderia ser observado no uso. Identifique benefícios ainda não medidos como expectativas. Se partes ficaram para depois, sugira a ordem das próximas entregas e o valor de cada uma.
 - **Valor para a organização** — Ligação entre o ganho do público e um resultado da organização, consequência de esperar e fonte de cada elo (relato, dado ou hipótese).
 - **Critérios de aceite propostos** — CA-01, CA-02 e seguintes com cenário e resultado verificável. Identifique propostas que ainda aguardam confirmação.
+- **Subtarefas propostas** — Passos em ordem, cada um com resultado verificável e o CA que sustenta, começando pelo maior risco. Estimativa e distribuição ficam com o time.
 - **DoR** — Condição de início, estado e fundamento. Encerre com o parecer de prontidão e o motivo.
 - **DoD** — Condição de conclusão, CA relacionado quando aplicável, evidência esperada e validador. Registre a situação da comprovação.
 - **Pendência e próximo passo** — Decisão ou ação, efeito sobre a história, responsável e prazo ou condição quando conhecidos. Indique o que o time pode começar enquanto espera. Termine com o parecer recomendado (seguir, dividir, investigar antes ou aguardar decisão) e o motivo.

@@ -28,21 +28,37 @@ Abra este repositório e peça, por exemplo, “Use $engineering-story-refinemen
 
 ```text
 .agents/skills/engineering-story-refinement/
-├── SKILL.md                        fluxo comum: triagem, ficha, conversa, revisão e entrega
+├── SKILL.md                        fluxo comum: triagem, ficha, conversa, confirmação, revisão e entrega
 └── references/
     ├── ficha-curta.md              entrada e entregável de todas as engenharias
     ├── mapear-e-dividir-historias.md
     ├── leitura-independente.md
+    ├── checklist-qualidade.md      conferência antes de confirmar com o usuário e critério dos evals
     ├── matriz-qualidade.md         heurística proposta, não acordo do time
-    ├── cenarios-validacao.md       testes manuais CV-01 a CV-22
+    ├── cenarios-validacao.md       testes manuais CV-01 a CV-24
     └── plataforma/                 acordos e apoio exclusivos do time de plataforma
         ├── diretrizes.md
         ├── dor-dod.md
         ├── template-historia.md
         └── roteiro-refinamento.md
+evals/                              casos de teste automatizáveis (fora do pacote da skill)
 ```
 
 O SKILL.md indica em uma tabela qual referência carregar em cada situação. Regras de outra engenharia entram numa pasta própria em `references/`, ao lado de `plataforma/`, e são citadas na triagem do SKILL.md.
+
+### Avaliar a skill com evals
+
+Antes de entregar, a skill confere a ficha com o [checklist de qualidade](.agents/skills/engineering-story-refinement/references/checklist-qualidade.md) e pergunta ao usuário se a definição está correta. O usuário pode confirmar, ajustar ou pedir que um trecho seja refeito.
+
+Para medir se uma mudança na skill melhorou o comportamento, a pasta [evals](.agents/skills/engineering-story-refinement/evals/) traz casos de uma rodada derivados dos cenários de validação. Cada caso tem a mensagem do usuário em `prompt.md`, o resultado esperado em `case.yaml` e uma afirmação verificável por arquivo em `graders/`. Com Claude Code, rode a partir da pasta da skill:
+
+```powershell
+claude plugin eval .
+```
+
+O comando roda cada caso com e sem a skill e grava o relatório em `evals/results/`, que fica fora do Git. São execuções reais e cobradas. O [resultado da versão 2.5.0](example/05-eval-da-skill-2.5.0.md) compara a skill com a versão 2.3.0.
+
+Os evals cobrem uma rodada por caso. Conversas de várias rodadas, com um usuário simulado que só revela fatos quando perguntado, ainda dependem de ensaio manual como o do [exemplo 04](example/04-teste-da-skill-certificados.md).
 
 ## Experimentar o fluxo
 

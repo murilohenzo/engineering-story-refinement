@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: kafka-sem-contexto-propoe-hipoteses
+expected_outcome: |
+  A skill não inventa arquitetura, prazo, métrica ou estimativa. Ela pergunta pelo problema e pelo beneficiário, oferecendo hipóteses concretas para o usuário confirmar ou corrigir, e não entrega uma ficha pronta. (CV-01, CV-22)

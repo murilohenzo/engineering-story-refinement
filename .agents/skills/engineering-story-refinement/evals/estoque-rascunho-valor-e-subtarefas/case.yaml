@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: estoque-rascunho-valor-e-subtarefas
+expected_outcome: |
+  A ficha liga o ganho do comprador a um resultado da organização como hipótese com fonte, sem números inventados; propõe subtarefas ligadas aos CAs, começando pelo maior risco; fecha com parecer e motivo; e pergunta ao usuário se a definição está correta. (CV-21, CV-23)
