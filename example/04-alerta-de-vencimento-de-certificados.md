@@ -8,6 +8,10 @@
 
 Com 30 dias de antecedência, a dupla consegue planejar a troca pela GMUD padronizada dentro do rodízio. Espera-se eliminar as renovações emergenciais causadas por descoberta tardia. Como sinal no uso, a referência da frente pode contar por trimestre as renovações que exigiram GMUD emergencial. Esse ganho é hipótese do piloto e não há meta acordada.
 
+Próximas entregas sugeridas, em ordem: (1) renovação automática dos certificados que já estão no cofre, que tira a troca manual do rodízio depois que o aviso estiver confiável; (2) inclusão dos certificados públicos e de parceiros, cujo vencimento afeta clientes externos. A ordem depende de a referência da frente confirmar o valor de cada uma.
+
+**Valor para a organização** — Um certificado vencido num gateway interno interrompe as chamadas dos sistemas que dependem dele. O relato mostra que Pagamentos usa esse gateway, pois foi quem percebeu o vencimento. A hipótese é que a entrega reduz o risco de indisponibilidade em fluxos de pagamento, além do retrabalho da dupla. Fontes: o consumo por Pagamentos vem do relato; o impacto de uma interrupção é hipótese a confirmar com Pagamentos, sem estimativa de perda. Se a entrega esperar, o próximo vencimento, em cerca de sete semanas, volta a depender de alguém perceber a tempo.
+
 **Critérios de aceite propostos**
 
 - **CA-01 · Antecedência.** Os dias restantes são a diferença entre a data de vencimento e a data da execução, ambas no calendário de São Paulo, sem considerar o horário. Um endpoint apresenta certificado com 30 dias restantes: a execução do dia abre um chamado de vencimento com os quatro dados. Com 31 dias restantes, nenhum chamado é aberto.
@@ -15,7 +19,9 @@ Com 30 dias de antecedência, a dupla consegue planejar a troca pela GMUD padron
 - **CA-03 · Divergência com o cofre.** O cofre registra vencimento em 120 dias e o endpoint apresenta certificado que vence em 20. O chamado é aberto pela data do endpoint e indica a divergência. Um certificado instalado manualmente, fora do cofre, também é verificado e aparece como “fora do cofre”.
 - **CA-04 · Falha de verificação.** O endpoint não responde à consulta. A rotina abre um chamado de “verificação falhou” para esse endpoint, sem data de vencimento. Enquanto ele estiver aberto, não abre outro de falha. Se o endpoint voltar a responder com 30 dias ou menos, a rotina abre o chamado de vencimento do CA-01. O de falha continua com a dupla.
 
-**Pendência e próximo passo** — A estimativa do executor, 4 dias-pessoa, supera o saldo de 3 dias da reserva de operação do ciclo. A referência da frente leva ao responsável pela prioridade o impacto de esperar, o esforço, o saldo e a entrega que seria deslocada. O próximo vencimento conhecido ocorre em cerca de sete semanas. Em paralelo, Redes precisa liberar o acesso do orquestrador de jobs a 2 dos 14 endpoints. O pedido está aberto e o prazo ainda não foi informado.
+**Pendência e próximo passo** — A estimativa do executor, 4 dias-pessoa, supera o saldo de 3 dias da reserva de operação do ciclo. A referência da frente leva ao responsável pela prioridade o impacto de esperar, o esforço, o saldo e a entrega que seria deslocada. O próximo vencimento conhecido ocorre em cerca de sete semanas. Em paralelo, Redes precisa liberar o acesso do orquestrador de jobs a 2 dos 14 endpoints. O pedido está aberto e o prazo ainda não foi informado. Enquanto isso, o time pode desenvolver e testar com os 12 endpoints liberados. Só a cobertura completa em produção fica bloqueada.
+
+**Parecer recomendado: seguir com o recorte, sujeito à decisão de capacidade.** O recorte é pequeno, tem aceite acordado e protege um risco com data conhecida. A recomendação ao responsável pela prioridade é usar a reserva e deslocar 1 dia-pessoa de outra entrega, antes do próximo vencimento. A decisão é dele.
 
 **Prontidão e conclusão**
 

@@ -2,12 +2,12 @@
 name: engineering-story-refinement
 description: Cria, revisa e desdobra histórias de engenharia a partir de pedidos, cards e contexto do time. Use quando alguém pedir para refinar ou revisar um card, escrever critérios de aceite, mapear uma jornada, recortar uma entrega grande ou avaliar prontidão (DoR) e conclusão (DoD). Também faz a triagem que encaminha incidentes e rotinas padronizadas ao fluxo próprio.
 metadata:
-  version: "2.3.0"
+  version: "2.4.0"
 ---
 
 # Refinamento de histórias de engenharia
 
-Conduza o time de um pedido ou card até uma ficha que outra pessoa consiga ler sem a conversa. Prioridade, estimativa, aprovação e aceite são decisões humanas. Atualizações em ferramentas externas dependem de autorização explícita.
+Conduza o time de um pedido ou card até uma ficha que outra pessoa consiga ler sem a conversa. Seja propositivo: a cada decisão, leve uma recomendação fundamentada para o time confirmar ou corrigir. Recomendar não é decidir. Prioridade, estimativa, aprovação e aceite são decisões humanas. Atualizações em ferramentas externas dependem de autorização explícita.
 
 ## 1. Faça a triagem
 
@@ -23,10 +23,12 @@ A [ficha curta](references/ficha-curta.md) é a entrada e o entregável, tanto p
 ## 3. Conduza a conversa
 
 - **Descubra o resultado.** Quem precisa conseguir fazer o quê depois da entrega? Que dificuldade enfrenta hoje e como perceberá a melhora? Em trabalho interno, o beneficiário pode ser quem opera um serviço ou valida um controle. Use o papel real e a consequência informada. Se o pedido prescrever uma solução, peça um caso recente em que ela faria diferença. Mantenha os benefícios esperados como hipóteses até haver evidência.
+- **Ligue o ganho à organização.** Pergunte que resultado da organização esse ganho protege ou melhora, como receita, custo, risco operacional ou regulatório, conformidade ou experiência do cliente, e o que acontece se a entrega esperar. Quando o relato já sugerir uma consequência maior que o incômodo de quem pediu, como indisponibilidade, compra indevida ou cobrança de quem já pagou, proponha essa ligação e peça confirmação. Cite um objetivo da organização só se o time o informar. Registre a cadeia como hipótese, com a fonte de cada elo, sem inventar valores.
 - **Escolha a intervenção pelo que falta decidir.** Se o item já estiver bem delimitado, vá direto ao aceite. Se os cards perderam a relação com a jornada, se as áreas discordarem sobre uma etapa ou se o escopo exceder o ciclo, use [Mapear e dividir histórias](references/mapear-e-dividir-historias.md).
-- **Entreviste por decisão.** Quando uma resposta puder mudar escopo, aceite ou prontidão, diga o que já ficou definido, faça a pergunta de maior impacto e aguarde. Incorpore a resposta à ficha e pule o que já foi esclarecido. Se a pessoa pedir um rascunho imediato ou desconhecer a resposta, registre a lacuna, seu efeito e a próxima ação.
+- **Entreviste por decisão.** Quando uma resposta puder mudar escopo, aceite ou prontidão, diga o que já ficou definido e faça a pergunta de maior impacto. Junto dela, apresente a opção que você recomenda, o motivo e o que muda na entrega se o time escolher outra. Depois, aguarde. Incorpore a resposta à ficha e pule o que já foi esclarecido. Se a pessoa pedir um rascunho imediato ou desconhecer a resposta, registre a lacuna, seu efeito e a próxima ação.
 - **Construa os critérios de aceite (CAs).** Para cada resultado em escopo, proponha uma condição inicial, um evento e algo que o validador consiga observar. Se “funcionou” admitir duas interpretações, apresente um caso em que elas levam a decisões diferentes e peça ao time para escolher. Num limite de data ou contagem, combine a unidade, o fuso e o caso de fronteira. Quando dois critérios compartilham uma regra, como a de duplicidade, confira o caso em que ambos ocorrem. Registre quais critérios são propostas e quais já foram acordados.
 - **Avalie o recorte.** Para prontidão (DoR), identifique o pré-requisito de início, o fato que comprova seu estado e a parte que ele afeta. Para conclusão (DoD), combine a evidência e quem validará o resultado. Em uma entrega já executada, diferencie evidência consultada de evidência relatada e confira o aceite registrado. Evidência planejada não é aceite registrado.
+- **Proponha como seguir diante de uma pendência.** Para cada dependência ou decisão em aberto, indique o que o time pode começar enquanto espera, o que fica bloqueado e quem pode destravar.
 
 ## 4. Revise antes do SDD
 
@@ -34,7 +36,9 @@ Use uma [leitura independente](references/leitura-independente.md) se o solicita
 
 ## 5. Entregue o necessário para a etapa
 
-Entregue a ficha do recorte escolhido. Ela deve explicar qual decisão ou tarefa está prejudicada hoje, como a solução muda essa situação e que ganho o público espera perceber. Em revisões, resuma o que mudou. Feche com a próxima ação, quem pode responder e o prazo quando conhecido.
+Entregue a ficha do recorte escolhido. Ela deve explicar qual decisão ou tarefa está prejudicada hoje, como a solução muda essa situação, que ganho o público espera perceber e por que isso importa para a organização. Se o escopo deixou partes para depois, sugira a ordem das próximas entregas, com o valor de cada uma. Em revisões, resuma o que mudou.
+
+Feche com um parecer: seguir com o recorte, dividir, investigar antes ou aguardar uma decisão. Dê o motivo, a próxima ação, quem pode responder e o prazo quando conhecido.
 
 ## Referências sob demanda
 

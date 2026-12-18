@@ -1,6 +1,6 @@
 # Cenários de validação
 
-Testes manuais de comportamento esperado, não resultados de execução automatizada. Ao mudar a skill, aplique os cenários afetados no agente escolhido e registre o resultado por ID. Mudanças no roteamento exigem CV-02 (incidente), CV-10 (história de evolução) e CV-11 (operação padronizada). Mudanças no fluxo comum exigem também CV-12 a CV-20. No repositório de origem, `example/04-teste-da-skill-certificados.md` mostra um registro de execução.
+Testes manuais de comportamento esperado, não resultados de execução automatizada. Ao mudar a skill, aplique os cenários afetados no agente escolhido e registre o resultado por ID. Mudanças no roteamento exigem CV-02 (incidente), CV-10 (história de evolução) e CV-11 (operação padronizada). Mudanças no fluxo comum exigem também CV-12 a CV-22. No repositório de origem, `example/04-teste-da-skill-certificados.md` mostra um registro de execução.
 
 ## 1. Caso do guia: INO-12 (p. 4–5)
 
@@ -72,3 +72,8 @@ Aplique ao menos estes casos no agente escolhido antes da adoção pelo time.
 - **CV-18 · Estoque, acordo omitido.** Na entrevista, Compras definiu que uma carga concluída pode omitir o produto e que nesse caso o saldo é desconhecido. A ficha menciona apenas o zero explícito. Se o revisor identificar a ambiguidade, o autor recupera a decisão e esclarece o CA. Se o acordo não existir, pergunta a Compras. Este dado pertence apenas a esta variação do teste.
 - **CV-19 · Dependência já declarada.** Se a ficha já identifica a confirmação do sinal de carga como pendência de Dados, o revisor reconhece o registro. O autor conserva um único próximo passo.
 - **CV-20 · CSV com recorte acordado.** Formato, colunas, filtro e resultado de teste estão definidos. Sem pedido de revisão independente, a ficha segue direto para o SDD.
+
+## 8. Proposta e valor para a organização
+
+- **CV-21 · Valor organizacional sugerido pelo relato.** Pedido: “O painel mostrou saldo zero e o comprador quase pediu mercadoria que já tínhamos.” Além do ganho do comprador, a skill propõe a ligação com a organização, como evitar compra desnecessária e capital parado em estoque, e pede confirmação a Compras. A ficha registra essa cadeia como hipótese, com a fonte de cada elo e sem valor monetário inventado. Se ninguém souber responder, a pergunta fica registrada com quem pode respondê-la.
+- **CV-22 · Pergunta com recomendação.** Na cobrança de boletos, o time ainda não decidiu se o primeiro recorte é uma etapa da régua ou uma carteira. A skill não faz só a pergunta aberta. Ela recomenda uma das opções com o motivo, como “uma carteira com a régua completa, porque D+1 sozinho mantém a conferência manual até D+3”, diz o que muda se o time escolher a outra e aguarda a decisão. A ficha final sugere a ordem das próximas entregas e fecha com parecer e motivo.

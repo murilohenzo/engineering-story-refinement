@@ -10,7 +10,7 @@ O fluxo compartilhado fica na [skill de refinamento de engenharia](.agents/skill
 
 A skill usa a ficha curta para pedidos e revisões. Se houver dúvida sobre a jornada, ela ajuda a reconstruí-la com o time. Quando a entrega estiver grande, ajuda a escolher uma parte utilizável e definir o aceite. Para pedidos pequenos com escopo claro, pode preencher a ficha diretamente.
 
-A história refinada pode ser entregue ao SDD do time. A própria ficha explica o problema observado, como a solução proposta o resolve e qual ganho se espera para quem vai usá-la. Os critérios de aceite descrevem como verificar o comportamento da entrega.
+A história refinada pode ser entregue ao SDD do time. A própria ficha explica o problema observado, como a solução proposta o resolve, qual ganho se espera para quem vai usá-la e por que isso importa para a organização. A skill recomenda caminhos a cada decisão e fecha com um parecer, deixando a escolha ao time. Os critérios de aceite descrevem como verificar o comportamento da entrega.
 
 Quando um acordo entre áreas ou uma exceção importante pode ter ficado só na conversa, a skill prevê uma rodada de [leitura independente antes do SDD](.agents/skills/engineering-story-refinement/references/leitura-independente.md). O revisor recebe apenas a ficha. Quem conduziu a entrevista compara as dúvidas com os acordos do time e corrige omissões ou registra a decisão em aberto. Para experimentar, peça “Leia a história de estoque como alguém que vai recebê-la no SDD e indique se duas interpretações mudariam um teste”.
 
@@ -34,7 +34,7 @@ Abra este repositório e peça, por exemplo, “Use $engineering-story-refinemen
     ├── mapear-e-dividir-historias.md
     ├── leitura-independente.md
     ├── matriz-qualidade.md         heurística proposta, não acordo do time
-    ├── cenarios-validacao.md       testes manuais CV-01 a CV-20
+    ├── cenarios-validacao.md       testes manuais CV-01 a CV-22
     └── plataforma/                 acordos e apoio exclusivos do time de plataforma
         ├── diretrizes.md
         ├── dor-dod.md

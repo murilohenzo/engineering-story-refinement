@@ -16,7 +16,7 @@ Percorra as cinco etapas abaixo em ordem. Aproveite as informações já forneci
 
 1. Indique a etapa atual. Em uma frase, diga o que a resposta já permite escrever na história.
 2. Avalie o que falta ou se contradiz e explique a consequência concreta para o escopo, o teste ou a execução.
-3. Faça uma pergunta principal usando os termos da demanda. Acrescente até duas perguntas relacionadas se ajudarem a fechar a mesma decisão. Termine a mensagem nas perguntas e aguarde o engenheiro.
+3. Faça uma pergunta principal usando os termos da demanda. Junto dela, apresente a opção que você recomenda, o motivo e o que muda na entrega se o engenheiro escolher outra. Acrescente até duas perguntas relacionadas se ajudarem a fechar a mesma decisão. Termine a mensagem nas perguntas e aguarde o engenheiro.
 4. Na rodada seguinte, incorpore a resposta ao rascunho. Se ela for vaga, use um cenário concreto para esclarecer. Se o engenheiro disser que ainda não sabe, registre a lacuna, o efeito e quem pode esclarecê-la, se conhecido. Siga para as etapas independentes. Se uma resposta mudar um acordo anterior, revise também os critérios e dependências afetados.
 
 Cada etapa pode ficar **definida**, **parcial** ou **pendente**, com uma razão curta baseada no relato. Esses estados descrevem a informação disponível para escrever a história. A prontidão para executar é avaliada na etapa 4. Quando o material inicial já resolver uma etapa, aproveite-o e avance. Evite transformar a lista de etapas em um questionário de uma só vez.
@@ -25,7 +25,7 @@ Cada etapa pode ficar **definida**, **parcial** ou **pendente**, com uma razão 
 
 ### 1. Problema e resultado esperado
 
-Descubra quem é afetado, o que acontece hoje, qual fato demonstra o problema e o que deveria mudar para esse público. Se o pedido prescrever uma solução, peça um caso recente em que ela faria diferença. A etapa está definida quando o engenheiro consegue distinguir o comportamento atual do resultado desejado. Registre benefícios ainda não medidos como expectativas.
+Descubra quem é afetado, o que acontece hoje, qual fato demonstra o problema e o que deveria mudar para esse público. Se o pedido prescrever uma solução, peça um caso recente em que ela faria diferença. A etapa está definida quando o engenheiro consegue distinguir o comportamento atual do resultado desejado. Registre benefícios ainda não medidos como expectativas. Pergunte também que resultado da organização esse ganho protege ou melhora, como receita, custo, risco operacional ou regulatório, conformidade ou experiência do cliente, e o que acontece se a entrega esperar. Quando o relato sugerir uma consequência maior, proponha essa ligação e peça confirmação. Não invente valores nem objetivos.
 
 ### 2. Descritivo e limites do escopo
 
@@ -55,11 +55,12 @@ Entregue o card após avaliar as cinco etapas. Uma pendência pode permanecer ex
 
 - **Título** — Verbo e resultado pretendido.
 - **Problema e público** — Situação atual, afetados, evidência disponível e consequência.
-- **Resultado e escopo** — Descreva o fluxo acordado e seus limites. Explique como a solução responde ao problema, qual ganho o público espera perceber e como esse ganho poderia ser observado no uso. Identifique benefícios ainda não medidos como expectativas.
+- **Resultado e escopo** — Descreva o fluxo acordado e seus limites. Explique como a solução responde ao problema, qual ganho o público espera perceber e como esse ganho poderia ser observado no uso. Identifique benefícios ainda não medidos como expectativas. Se partes ficaram para depois, sugira a ordem das próximas entregas e o valor de cada uma.
+- **Valor para a organização** — Ligação entre o ganho do público e um resultado da organização, consequência de esperar e fonte de cada elo (relato, dado ou hipótese).
 - **Critérios de aceite propostos** — CA-01, CA-02 e seguintes com cenário e resultado verificável. Identifique propostas que ainda aguardam confirmação.
 - **DoR** — Condição de início, estado e fundamento. Encerre com o parecer de prontidão e o motivo.
 - **DoD** — Condição de conclusão, CA relacionado quando aplicável, evidência esperada e validador. Registre a situação da comprovação.
-- **Pendência e próximo passo** — Decisão ou ação, efeito sobre a história, responsável e prazo ou condição quando conhecidos.
+- **Pendência e próximo passo** — Decisão ou ação, efeito sobre a história, responsável e prazo ou condição quando conhecidos. Indique o que o time pode começar enquanto espera. Termine com o parecer recomendado (seguir, dividir, investigar antes ou aguardar decisão) e o motivo.
 
 Em revisões, indique após o card o que mudou. Preserve decisões confirmadas e sinalize hipóteses ou propostas. Registre como “a confirmar” nomes, datas, estimativas e compromissos ainda desconhecidos.
 

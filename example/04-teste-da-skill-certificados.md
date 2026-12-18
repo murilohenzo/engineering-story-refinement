@@ -1,4 +1,4 @@
-# Teste 04 · Skill 2.3.0 na renovação de certificados
+# Teste 04 · Skill 2.3.0 e 2.4.0 na renovação de certificados
 
 Ensaio fictício que testa a [skill de refinamento, versão 2.3.0](../.agents/skills/engineering-story-refinement/SKILL.md) depois da reorganização das referências em fluxo comum e plataforma. O pedido, as respostas do time e os números são inventados para o teste. O entregável é a [história de alerta de vencimento](04-alerta-de-vencimento-de-certificados.md).
 
@@ -50,6 +50,19 @@ O campo opcional **Prontidão e conclusão** da ficha curta só aparece quando o
 
 - **Regra nova nos CAs.** As duas lacunas eram de um tipo geral. O SKILL.md passou a pedir unidade, fuso e caso de fronteira em limites de data, e a conferir o caso combinado quando dois critérios compartilham uma regra.
 - **Portabilidade.** A verificação de links mostrou que um link de dentro da skill para `example/` quebraria quando a pasta fosse copiada para outro projeto. O link virou texto simples.
+
+## Revisão com a versão 2.4.0
+
+Uma avaliação posterior mostrou que a ficha registrava só o ganho da dupla (menos GMUDs emergenciais) e omitia o valor maior sugerido pelo próprio relato: o gateway atende Pagamentos, e um vencimento interrompe essas chamadas. A versão 2.4.0 da skill passou a pedir essa ligação, a recomendar opções junto das perguntas e a fechar com parecer. Reaplicando o fluxo nesta ficha:
+
+| Regra nova | Efeito na ficha | Cenário |
+| --- | --- | --- |
+| Ligar o ganho à organização | Campo **Valor para a organização**: risco de indisponibilidade em fluxos de pagamento, como hipótese a confirmar com Pagamentos e sem estimativa de perda | CV-21 |
+| Sugerir a ordem das próximas entregas | Renovação automática dos certificados do cofre e, depois, certificados públicos e de parceiros, cada um com seu valor | CV-22 |
+| Indicar como seguir diante de uma pendência | O time desenvolve com os 12 endpoints liberados enquanto Redes libera os 2 restantes | CV-22 |
+| Fechar com parecer | Seguir com o recorte, sujeito à decisão de capacidade, com a recomendação levada ao responsável pela prioridade | CV-22 |
+
+Conferência de mesa do fluxo comum: CV-12 a CV-20 continuam sustentados. As regras novas acrescentam perguntas e campos, mas não removem o que esses cenários exigem. O campo de valor organizacional não obriga a inventar dados: se ninguém souber responder, a ficha registra a pergunta e quem pode respondê-la. Essa revisão foi feita pelo mesmo agente que alterou a skill, sem nova leitura independente.
 
 ## Limitações
 
